@@ -2,6 +2,7 @@ from heapq import heappop, heappush
 import re
 
 from ..schema import ContractError, active, number, phrase, terms, validate_request_filters
+from ..session_memory import apply_session_anchor
 
 def resolve_glossary(rows, scope, at):
     applicable = [row for row in rows if active(row, at) and row.scope in ('global', scope)]
@@ -57,6 +58,9 @@ def rewrite(frame, rows):
     if cycles:
         frame.graph_exceptions['alias_cycle_stopped'] += len(cycles)
     annotate(frame, normalized, expansions)
+    # 同一会话的省略续查（如只说“绕行”）用历史首屏证明的原站锚点补词，
+    # 不经过当前词表的别名展开，避免旧别名改指后照搬上一句查到别处。
+    apply_session_anchor(frame)
 
 
 def normalize(demand):

@@ -24,3 +24,4 @@
 | TRAP-26 | 两个调用方不能用同一旧版本各自推进发布。 | `src/detourbrief/desk.py` | `tests/test_release_lifecycle.py::TestReleaseLifecycle::test_stale_revision_does_not_publish` |
 | TRAP-14 | 同一批内重复业务键被一并隔离。 | `src/detourbrief/stop_glossary/service.py` | `tests/test_stop_glossary.py::TestBusinessRules::test_reject_duplicate_references` |
 | TRAP-23 | 档期结束端点不能排入新任务。 | `src/detourbrief/poster_similarity/decisions.py` | `tests/test_poster_similarity.py::TestBusinessRules::test_exclusive_end` |
+| THREAD-1 | 同 thread 只说“绕行”续查原站；词表改指后凭首屏独立站序召回当前图卡；空轮携带旧线索；较早 `at` 排除晚记录。 | `src/detourbrief/session_memory.py` `src/detourbrief/desk.py` `src/detourbrief/stop_glossary/rewrite.py` `src/detourbrief/journal.py` | `tests/test_session_thread.py` |

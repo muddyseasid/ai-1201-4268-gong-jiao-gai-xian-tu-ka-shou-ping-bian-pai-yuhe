@@ -1,5 +1,6 @@
 from .journal import DetourRegister
 from .schema import ContractError, DetourInquiry, CorridorReview, boolean, checksum, encode, instant, integer, key, text
+from . import session_memory
 
 from .stop_glossary import service as stop_glossary
 from .detour_cards import service as detour_cards
@@ -111,6 +112,8 @@ class TransitDesk:
                 if module is INVENTORY:
                     frame.indexed = self.journal.find_refs(db, module.STAGE, profile, frame.stop_terms)
                 module.evaluate(frame, rows)
+            # 汇总本轮首屏证据，生成下一轮可用的会话线索；查空时携带旧线索。
+            session_memory.remember_clue(frame)
             exposure = self.journal.record_lookup(db, demand, revision, frame.corridor_trace.get('remember'),
                                                   len(frame.featured_posters), frame.corridor_trace.pop('allocation', None))
         for private_field in ('remember',):
