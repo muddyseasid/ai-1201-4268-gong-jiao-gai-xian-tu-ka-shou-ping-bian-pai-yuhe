@@ -1,0 +1,19 @@
+{
+  "query": "滨河南站 河桥 绕行",
+  "at": 20000,
+  "actor": "operator",
+  "scope": "desk",
+  "limit": 5,
+  "facts": {
+    "commute_stops": [
+      "bridge",
+      "river",
+      "park"
+    ],
+    "notice_at": 20000,
+    "commute_at": 20005,
+    "desired_stop_count": 4.0,
+    "min_leg_count": 2.0,
+    "max_review_age": 13.0
+  }
+}

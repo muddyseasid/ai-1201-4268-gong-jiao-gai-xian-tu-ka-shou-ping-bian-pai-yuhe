@@ -1,0 +1,464 @@
+{
+  "seed": {
+    "command": "load-baseline",
+    "expected": 0,
+    "reason": "导入当前在用台账",
+    "operations": {
+      "stop_glossary": [
+        {
+          "ref": "desk-phrase",
+          "form": "滨河南站",
+          "expansions": [
+            "公交改线"
+          ],
+          "scope": "desk",
+          "priority": 4,
+          "starts": 19700
+        },
+        {
+          "ref": "regional-phrase",
+          "form": "绕行",
+          "expansions": [
+            "bus-detour"
+          ],
+          "scope": "global",
+          "starts": 19720
+        }
+      ],
+      "detour_cards": [
+        {
+          "ref": "replacement-a",
+          "label": "滨河走廊改线图卡",
+          "group": "north",
+          "field": "公交改线 河桥段。滨河南站 河桥 绕行。",
+          "keywords": [
+            "公交改线",
+            "河桥段",
+            "bus-detour"
+          ],
+          "location_code": "focus-a",
+          "starts": 19700,
+          "ends": 20240,
+          "quality": 0.86,
+          "stops": [
+            "bridge",
+            "river"
+          ],
+          "notice_family": "first-family",
+          "issued_at": 19988,
+          "notice_from": 19986,
+          "notice_to": 20054,
+          "affected_stops": 4.0,
+          "walking_extension": 130.0,
+          "signage_age": 30.0,
+          "leg_count": 2.0,
+          "old_stop_gap": 80.0,
+          "agency_followers": 12.0,
+          "loop_length": 7.0,
+          "alert_lag": 7.0,
+          "field_review_age": 13.0,
+          "revised_segments": 2.0,
+          "live_priority": 3.0,
+          "headway_delta": 6.0,
+          "running_time": 24.0,
+          "remaining_service": 30.0,
+          "sign_deploy": 4.0,
+          "direction_match": 55.0,
+          "duplicate_load": 2.0,
+          "area_spread": 2.0,
+          "patch_age": 10.0
+        },
+        {
+          "ref": "replacement-b",
+          "label": "公园环线临时图卡",
+          "group": "south",
+          "field": "河桥段 bus-detour。工作登记更新后生效。",
+          "keywords": [
+            "公交改线",
+            "河桥段"
+          ],
+          "location_code": "focus-b",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.76,
+          "stops": [
+            "river",
+            "park"
+          ],
+          "notice_family": "second-family",
+          "issued_at": 19982,
+          "notice_from": 20003,
+          "notice_to": 20094,
+          "affected_stops": 5.0,
+          "walking_extension": 105.0,
+          "signage_age": 25.25,
+          "leg_count": 3.0,
+          "old_stop_gap": 68.75,
+          "agency_followers": 14.0,
+          "loop_length": 5.75,
+          "alert_lag": 5.75,
+          "field_review_age": 10.5,
+          "revised_segments": 2.0,
+          "live_priority": 4.0,
+          "headway_delta": 5.0,
+          "running_time": 20.75,
+          "remaining_service": 35.0,
+          "sign_deploy": 2.75,
+          "direction_match": 61.5,
+          "duplicate_load": 1.0,
+          "area_spread": 2.0,
+          "patch_age": 7.25
+        },
+        {
+          "ref": "replacement-c",
+          "label": "滨河走廊向南单图",
+          "group": "north",
+          "field": "公交改线 河桥段。滨河南站 河桥 绕行。",
+          "keywords": [
+            "公交改线",
+            "河桥段"
+          ],
+          "location_code": "focus-a",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.59,
+          "stops": [
+            "bridge",
+            "river"
+          ],
+          "notice_family": "first-family",
+          "issued_at": 19968,
+          "notice_from": 19980,
+          "notice_to": 20023,
+          "affected_stops": 3.0,
+          "walking_extension": 155.0,
+          "signage_age": 34.75,
+          "leg_count": 1.0,
+          "old_stop_gap": 91.25,
+          "agency_followers": 10.0,
+          "loop_length": 8.25,
+          "alert_lag": 8.25,
+          "field_review_age": 15.5,
+          "revised_segments": 2.0,
+          "live_priority": 2.0,
+          "headway_delta": 7.0,
+          "running_time": 27.25,
+          "remaining_service": 25.0,
+          "sign_deploy": 5.25,
+          "direction_match": 48.5,
+          "duplicate_load": 3.0,
+          "area_spread": 2.0,
+          "patch_age": 12.75
+        },
+        {
+          "ref": "replacement-d",
+          "label": "下月开行的新图",
+          "group": "south",
+          "field": "河桥段 bus-detour。工作登记更新后生效。",
+          "keywords": [
+            "公交改线",
+            "河桥段"
+          ],
+          "location_code": "focus-a",
+          "starts": 20080,
+          "ends": null,
+          "quality": 0.82,
+          "stops": [
+            "unrelated"
+          ],
+          "notice_family": "second-family",
+          "issued_at": 20062,
+          "notice_from": 20090,
+          "notice_to": 20120,
+          "affected_stops": 8.0,
+          "walking_extension": 205.0,
+          "signage_age": 44.25,
+          "leg_count": 4.0,
+          "old_stop_gap": 113.75,
+          "agency_followers": 19.0,
+          "loop_length": 17.0,
+          "alert_lag": 10.75,
+          "field_review_age": 20.5,
+          "revised_segments": 4.0,
+          "live_priority": 4.0,
+          "headway_delta": 9.0,
+          "running_time": 50.0,
+          "remaining_service": 45.0,
+          "sign_deploy": 7.75,
+          "direction_match": 74.5,
+          "duplicate_load": 4.0,
+          "area_spread": 4.0,
+          "patch_age": 18.25
+        }
+      ],
+      "corridor_overlap": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "tags": [
+            "bridge",
+            "river",
+            "park"
+          ],
+          "minimum": 0.12,
+          "boost": 1
+        }
+      ],
+      "live_notices": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "field": "issued_at",
+          "ceiling": 20210,
+          "tenure": 1
+        }
+      ],
+      "poster_similarity": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "start_field": "notice_from",
+          "end_field": "notice_to",
+          "span": 4,
+          "cutoff": 0
+        }
+      ],
+      "corridor_balance": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "cap": 1,
+          "strength": 0.9,
+          "near": 0.55
+        }
+      ],
+      "card_digest": [
+        {
+          "ref": "desk-delivery",
+          "group_cap": 2,
+          "min_score": 0,
+          "starts": 19880
+        }
+      ]
+    }
+  },
+  "demand": {
+    "query": "滨河南站 河桥 绕行",
+    "at": 20000,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "commute_stops": [
+        "bridge",
+        "river",
+        "park"
+      ],
+      "notice_at": 20000,
+      "commute_at": 20005,
+      "desired_stop_count": 4.0,
+      "min_leg_count": 2.0,
+      "max_review_age": 13.0
+    }
+  },
+  "change": {
+    "command": "revise-operation",
+    "expected": 1,
+    "reason": "更新站名并下架现场公告已过期的图卡",
+    "operations": {
+      "stop_glossary": [
+        {
+          "ref": "desk-phrase",
+          "form": "滨河南站",
+          "expansions": [
+            "河桥段",
+            "bus-detour"
+          ],
+          "scope": "desk",
+          "priority": 4,
+          "starts": 19700
+        }
+      ],
+      "detour_cards": [
+        {
+          "ref": "replacement-b",
+          "label": "公园环线临时图卡",
+          "group": "south",
+          "field": "河桥段 bus-detour。工作登记更新后生效。",
+          "keywords": [
+            "公交改线",
+            "河桥段"
+          ],
+          "location_code": "focus-b",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.94,
+          "stops": [
+            "river",
+            "park"
+          ],
+          "notice_family": "second-family",
+          "issued_at": 19982,
+          "notice_from": 20003,
+          "notice_to": 20094,
+          "walking_extension": 105.0,
+          "signage_age": 25.25,
+          "old_stop_gap": 68.75,
+          "agency_followers": 14.0,
+          "loop_length": 5.75,
+          "field_review_age": 10.5,
+          "revised_segments": 2.0,
+          "live_priority": 4.0,
+          "headway_delta": 5.0,
+          "running_time": 20.75,
+          "remaining_service": 35.0,
+          "sign_deploy": 2.75,
+          "direction_match": 61.5,
+          "duplicate_load": 1.0,
+          "area_spread": 2.0,
+          "patch_age": 7.25,
+          "corridor_bulletin": {
+            "posting_day": "BUS-edition-b",
+            "signed_at": 19998,
+            "observations": {
+              "BUS:affected-stops": {
+                "unit": "count",
+                "quantity": 5.0
+              },
+              "BUS:leg-count": {
+                "unit": "count",
+                "quantity": 3.0
+              },
+              "BUS:alert-lag": {
+                "unit": "s",
+                "quantity": 345.0
+              }
+            }
+          }
+        },
+        {
+          "ref": "broken-inbound",
+          "label": "验收夹页",
+          "group": "north",
+          "starts": 20005,
+          "ends": 19995
+        },
+        {
+          "ref": "foreign-measurement",
+          "label": "公园环线临时图卡",
+          "group": "south",
+          "field": "河桥段 bus-detour。工作登记更新后生效。",
+          "keywords": [
+            "公交改线",
+            "河桥段"
+          ],
+          "location_code": "focus-b",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.94,
+          "stops": [
+            "river",
+            "park"
+          ],
+          "notice_family": "second-family",
+          "issued_at": 19982,
+          "notice_from": 20003,
+          "notice_to": 20094,
+          "walking_extension": 105.0,
+          "signage_age": 25.25,
+          "old_stop_gap": 68.75,
+          "agency_followers": 14.0,
+          "loop_length": 5.75,
+          "field_review_age": 10.5,
+          "revised_segments": 2.0,
+          "live_priority": 4.0,
+          "headway_delta": 5.0,
+          "running_time": 20.75,
+          "remaining_service": 35.0,
+          "sign_deploy": 2.75,
+          "direction_match": 61.5,
+          "duplicate_load": 1.0,
+          "area_spread": 2.0,
+          "patch_age": 7.25,
+          "corridor_bulletin": {
+            "posting_day": "BUS-edition-b",
+            "signed_at": 19998,
+            "observations": {
+              "BUS:affected-stops": {
+                "unit": "unknown-scale-BUS",
+                "quantity": 1
+              },
+              "BUS:leg-count": {
+                "unit": "count",
+                "quantity": 3.0
+              },
+              "BUS:alert-lag": {
+                "unit": "s",
+                "quantity": 345.0
+              }
+            }
+          }
+        }
+      ],
+      "card_digest": [
+        {
+          "ref": "desk-delivery",
+          "group_cap": 1,
+          "min_score": 0,
+          "starts": 19880
+        }
+      ]
+    },
+    "withdrawals": {
+      "replacement-a": true
+    }
+  },
+  "degraded": {
+    "query": "滨河南站 河桥 绕行",
+    "at": 20001,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "commute_stops": [
+        "bridge",
+        "river",
+        "park"
+      ],
+      "notice_at": 20000,
+      "commute_at": 20005,
+      "desired_stop_count": 4.0,
+      "min_leg_count": 2.0,
+      "max_review_age": 13.0
+    }
+  },
+  "restore": {
+    "command": "restore-prior",
+    "expected": 2,
+    "reason": "恢复上次经核验的发布",
+    "restore": 1
+  },
+  "recheck": {
+    "query": "滨河南站 河桥 绕行",
+    "at": 20005,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "commute_stops": [
+        "bridge",
+        "river",
+        "park"
+      ],
+      "notice_at": 20000,
+      "commute_at": 20005,
+      "desired_stop_count": 4.0,
+      "min_leg_count": 2.0,
+      "max_review_age": 13.0
+    }
+  }
+}

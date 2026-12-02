@@ -1,0 +1,11 @@
+[project]
+name = "detourbrief"
+version = "0.1.0"
+description = "公交改线图卡首屏编排"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
